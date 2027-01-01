@@ -1,10 +1,10 @@
 module github.com/pallat/snake
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/hajimehoshi/ebiten/v2 v2.5.4
-	golang.org/x/image v0.10.0
+	golang.org/x/image v0.41.0
 )
 
 require (
